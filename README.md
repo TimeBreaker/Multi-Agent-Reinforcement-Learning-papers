@@ -515,6 +515,7 @@ Paper|Code|Accepted at|Year
 [LLM-Coordination: Evaluating and Analyzing Multi-agent Coordination Abilities in Large Language Models](https://arxiv.org/abs/2310.03903)|https://github.com/eric-ai-lab/llm_coordination|NAACL Findings|2025
 [GAMMA: Learning to Cooperate with Humans using Generative Agents](https://arxiv.org/abs/2411.13934)||NeurIPS|2024
 [Speaking the Language of Teamwork: LLM-Guided Credit Assignment in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2502.03723)|||2025
+[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/abs/2605.16757)|https://github.com/haoranlustat/NeuroMAS|STAI-X|2026
 
 
 ## Zero-Shot Coordination
