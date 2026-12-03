@@ -515,6 +515,10 @@ Paper|Code|Accepted at|Year
 [LLM-Coordination: Evaluating and Analyzing Multi-agent Coordination Abilities in Large Language Models](https://arxiv.org/abs/2310.03903)|https://github.com/eric-ai-lab/llm_coordination|NAACL Findings|2025
 [GAMMA: Learning to Cooperate with Humans using Generative Agents](https://arxiv.org/abs/2411.13934)||NeurIPS|2024
 [Speaking the Language of Teamwork: LLM-Guided Credit Assignment in Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2502.03723)|||2025
+[OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918)|||2025
+[AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607)|https://github.com/Daviddjddu/Autonumerics||2026
+[PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878)|https://github.com/WhymustIhaveaname/PerspectiveGap||2026
+[Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/abs/2606.24177)|https://github.com/AutoResearch-Factory/Agon||2026
 
 
 ## Zero-Shot Coordination
