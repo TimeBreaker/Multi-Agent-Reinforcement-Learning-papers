@@ -105,6 +105,7 @@ Gigastep|[Gigastep - One Billion Steps per Second Multi-agent Reinforcement Lear
 POGEMA|[POGEMA: A Benchmark Platform for Cooperative Multi-Agent Pathfinding](https://arxiv.org/abs/2407.14931)|https://github.com/Cognitive-AI-Systems/pogema|ICLR|2025
 MOMAland|[MOMAland: A Set of Benchmarks for Multi-Objective Multi-Agent Reinforcement Learning](https://arxiv.org/abs/2407.16312)|https://github.com/Farama-Foundation/momaland||2024
 MARBLER|[MARBLER: Standardized Evaluation of Multi-Robot Reinforcement Learning Algorithms](https://arxiv.org/abs/2307.03891)|https://github.com/GT-STAR-Lab/MARBLER|IEEE MRS|2023
+DECOY|[A Data-Driven Discretized CS:GO Simulation Environment to Facilitate Strategic Multi-Agent Planning Research](https://arxiv.org/abs/2509.06355)|https://github.com/HATS-ICT/decoy|WSC|2025
 
 
 ## Dealing With Credit Assignment Issue
